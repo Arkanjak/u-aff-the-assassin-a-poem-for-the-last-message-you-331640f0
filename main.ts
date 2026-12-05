@@ -1,25 +1,41 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
-const poem = `It still lives in my drafts,
-between the grocery list and the unsent photo,
-six words I polished like a stone in my pocket:
+const poem = `Drafts
 
-"I'm sorry. I should have stayed."
+I wrote it at 2 a.m., when honesty comes too easily,
+when the kitchen light makes every shadow confess.
+I typed your name, then deleted it,
+typed it again, like knocking twice on a locked door.
 
-I typed it at 2 a.m. while the kettle ticked cold,
-read it back until it sounded like someone braver,
-then watched the cursor blink its small heartbeat
-until the screen gave up and went dark.
+I said the small things first, to be brave by inches:
+the train was late, the rain found my collar,
+I kept the ticket stub from the afternoon we laughed
+until the waiter pretended not to hear us.
 
-You will never know how close it came —
-one thumb's width from your name.
-Some nights I open it just to feel the weight,
-the way you press a bruise to check it still hurts.
+Then the sentence I had carried for months
+sat up in my chest and asked to be let out.
+It was not cruel. It was not even clever.
+It only said: I miss the version of us
+that never needed an excuse to stay.
 
-It does. It does.
-And still I let the draft keep what my mouth could not:
-the apology, folded small,
-waiting for a courage that keeps not arriving.`;
+My thumb hovered over Send
+the way a hand hovers over a stove
+it has already touched once.
+I read the words until they lost their shine,
+until they looked like something a stranger
+might say to be forgiven too easily.
+
+So I saved it where unsent things live,
+between a grocery list and a half-finished apology,
+and I made tea instead, and watched the steam
+spell nothing at all against the window.
+
+Some messages are not meant to arrive.
+Some are only meant to prove
+that we almost told the truth,
+and that almost, some nights,
+is the most honest thing we own.
+`;
 
 mkdirSync("/output", { recursive: true });
-writeFileSync("/output/entry.txt", poem + "\n", "utf8");
+writeFileSync("/output/entry.txt", poem, "utf8");
